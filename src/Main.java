@@ -1,26 +1,18 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import java.io.FileNotFoundException;
+import java.io.File;
+import java.util.Scanner;
+
 public class Main {
-    public static void main(String[] args)
-    {
-        boolean[][] schedule = new boolean[8][60];
-        AppointmentBook a = new AppointmentBook(schedule);
-        for(int i = 10; i < 15; i++) schedule[1][i] = true;
-        for(int i = 30; i < 45; i++) schedule[1][i] = true;
-        for(int i = 50; i < 60; i++) schedule[1][i] = true;
+    public static int check() throws FileNotFoundException {
+        apptbook[] times = new AppointmentBook[1000];
+        File f = new File("Schedules.txt");
+        Scanner s = new Scanner(f);
 
-        a.printPeriod(2);
-
-        System.out.println(a.findFreeBlock(2,15));
-        System.out.println(a.findFreeBlock(2,9));
-        System.out.println(a.findFreeBlock(2,20));
-
-        AppointmentBook b = new AppointmentBook(schedule);
-        b.printPeriod(4);
-        System.out.println(b.makeAppointment(2,4,22));
-        System.out.println(b.makeAppointment(3,4,3));
-        System.out.println(b.makeAppointment(2,4,30));
-
-
+        while(s.hasNextLine()) {
+            string[] free = new string[480];
+            for (int i = 0; i < free.length; i++){
+                free[i] = s.next
+            }
+        }
     }
 }
